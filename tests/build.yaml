@@ -1,0 +1,16 @@
+# Compiles the package from this checkout
+esphome:
+  name: wall-socket-test
+  friendly_name: Wall Socket Test
+packages:
+  socket: !include ../haifa-tbu-02.yaml
+logger:
+api:
+  encryption:
+    key: "bWktaGVhdGVyLWNpLWR1bW15LWtleS0wMTIzNDU2Nzg="
+ota:
+  - platform: esphome
+    password: ci-only
+wifi:
+  ssid: ci-only
+  password: ci-only-password
