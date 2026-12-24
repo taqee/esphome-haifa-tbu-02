@@ -5,6 +5,9 @@ switch in Home Assistant, and the two buttons work without Wi-Fi.
 
 This is the **Wi-Fi** version with an ESP8266. Zigbee sockets that look the same will not work with it.
 
+The [Milfra TBU02](https://templates.blakadder.com/milfra_TBU02.html) looks the same and uses the same pins. That page
+warns that newer units have a different Wi-Fi module, so check for an ESP8266EX on the board before flashing.
+
 > **Status:** the pins and logic come from the configuration running on eight of these sockets with ESPHome
 > 2026.12.2. This package is a cleaned-up copy of it and has not been flashed to a socket yet.
 
@@ -34,6 +37,8 @@ substitutions:
 | 5 | Right button (active low) |
 | 16 | Left button (active low) |
 | 4 | Status light (active low) |
+
+The stock firmware's configuration lists the same pins.
 
 ## Behaviour
 
